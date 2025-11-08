@@ -1,0 +1,7 @@
+echo "Kac yasindasin sen?"
+read anana_sor
+if [ $anana_sor -gt 30 ]; then
+echo "Pardon abi"
+else
+echo "O soru oyle mi sorulur dalyarak"
+fi
